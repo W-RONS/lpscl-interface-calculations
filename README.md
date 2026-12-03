@@ -1,0 +1,10 @@
+# LPSCl interface calculations
+
+Research archive for first-principles calculations on Li₆PS₅Cl and related electrode interface models. The project spans Quantum ESPRESSO calculations for three- and two-bulk-unit-thick slabs and ORCA calculations for finite clusters and molecular interfaces.
+
+| Workflow | Archived data |
+| --- | --- |
+| ORCA finite-cluster binding energies | [Final comparison in vacuum and CPCM (ε = 10)](orca/2026-12-03-binding-energies/) |
+| Quantum ESPRESSO slab calculations | Three- and two-bulk-unit-thick datasets pending publication |
+
+The first dataset contains the calculation inputs, coordinates and outputs underlying 25 plotted binding energies. The dataset README documents the energy convention, geometry constraints and how to trace each plotted value to the three total energies it uses.
