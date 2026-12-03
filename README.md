@@ -5,6 +5,7 @@ Research archive for first-principles calculations on Li₆PS₅Cl and related e
 | Workflow | Archived data |
 | --- | --- |
 | ORCA finite-cluster binding energies | [Final comparison in vacuum and CPCM (ε = 10)](orca/2026-12-03-binding-energies/) |
+| ORCA LPSCl Route A | [Binding energies and energy decomposition on QE geometries](orca/2026-12-02-lpscl-route-a/) |
 | ORCA LPSCl vacuum diagnostics | [52-atom rigid cluster SCF and constrained relaxation](orca/2026-12-01-lpscl-vacuum-scf/) |
 | Quantum ESPRESSO slab calculations | Three- and two-bulk-unit-thick datasets pending publication |
 
